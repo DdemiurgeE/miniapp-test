@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiniApp Test</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'JetBrains Mono', monospace, sans-serif;
+      background: #0a0a0a;
+      color: #ccc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      flex-direction: column;
+      gap: 16px;
+    }
+    h1 { font-size: 2rem; color: #fff; }
+    .badge {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 8px;
+      padding: 8px 20px;
+      font-size: 0.85rem;
+      color: #888;
+    }
+    .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+           background: #4ade80; margin-right: 8px; animation: pulse 2s infinite; }
+    @keyframes pulse { 0%,100% { opacity:1 } 50% { opacity:.4 } }
+  </style>
+</head>
+<body>
+  <h1>MiniApp Test</h1>
+  <div class="badge"><span class="dot"></span>Built with Kaniko · Deployed on k8s</div>
+  <div class="badge">github.com/DdemiurgeE/miniapp-test</div>
+</body>
+</html>
